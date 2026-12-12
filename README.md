@@ -39,4 +39,4 @@ I am a Junior Developer and Informatics undergraduate passionate about software 
 
 <br clear="both"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=4" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:6a0dad,100:c77dff&height=4" width="100%" />
