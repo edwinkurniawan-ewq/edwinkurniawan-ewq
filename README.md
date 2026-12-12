@@ -1,5 +1,3 @@
-<img align="right" width="235" src="./raiden.png" alt="Raiden" />
-
 ### ✦ Hi, I'm Edwin 👋
 
 > **Junior Developer**
@@ -15,6 +13,8 @@ I am a Junior Developer and Informatics undergraduate passionate about software 
 <img src="https://komarev.com/ghpvc/?username=edwinkurniawan-ewq&style=flat-square&color=orange&label=VIEWS" alt="Profile Views" />
 
 <br/>
+
+<img align="right" width="235" src="./raiden.png" alt="Raiden" />
 
 ### ◆ Languages & Tools
 
@@ -32,6 +32,7 @@ I am a Junior Developer and Informatics undergraduate passionate about software 
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 <sub>▸ **OS, TOOLS & DESIGN**</sub><br/>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
